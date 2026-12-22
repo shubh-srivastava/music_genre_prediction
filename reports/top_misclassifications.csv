@@ -1,0 +1,51 @@
+song_id,title,artist_or_channel,true_parent,pred_parent,true_leaf,pred_leaf,pred_confidence,true_prob,fold
+punjabi_hiphop_trap__P9acqIy76Uw,REAL BADMAN (Official Video) Karan Aujla,Karan Aujla,hiphop,hiphop,punjabi_hiphop_trap,desi_hiphop,0.9079,0.0245,2
+bollywood_dance__8e1S7Y5KAFM,"PERFECT - Guru Randhawa, Varun Dhawan, Janhvi Kapoor | Sunny Sanskari Ki Tulsi Kumari",Sony Music India,desi_dance,hiphop,bollywood_dance,desi_hiphop,0.9056,0.0018,3
+acoustic_indie__HDRr0Gf76Fc,Indian Monsoon | Official Music Video | Tech Panda & Kenzani |  2021,Tech Panda X Kenzani,modern_melodic,edm,acoustic_indie,edm,0.9000,0.0316,3
+punjabi__dESIGVxSSCE,"Dhurandhar The Revenge - AARI AARI (Video)| Ranveer Singh | Shashwat Sachdev,Bombay Rockers|Aditya D",T-Series,desi_dance,desi_dance,punjabi,bollywood_dance,0.8974,0.0289,2
+punjabi_hiphop_trap__cl0a3i2wFcc,Diljit Dosanjh - G.O.A.T. (Official Music Video),Diljit Dosanjh,hiphop,desi_dance,punjabi_hiphop_trap,punjabi,0.8955,0.0119,1
+punjabi__LYEqeUr-158,"Sauda Khara Khara |Good Newwz| Akshay Kumar , Kareena , Diljit , Kiara| Sukhbir,Dhvani,Lijo,DjChetas",Zee Music Company,desi_dance,desi_dance,punjabi,bollywood_dance,0.8906,0.0298,2
+punjabi_hiphop_trap__ANyniLj39Ac,RIVALWAR DILJIT DOSANJH | PUNJABI AUDIO SONG | ISHQ HO GAYA | SACHIN AHUJA | T-SERIES,T-Series Apna Punjab,hiphop,desi_dance,punjabi_hiphop_trap,punjabi,0.8898,0.0107,1
+bollywood_dance__b6133U-zmqQ,Dekha Jo Tujhe Yaar Dil Mein Baji Guitar | Apna Sapna Money Money | Riteish Deshmukh | Pritam | Mika,Tips Official,desi_dance,desi_dance,bollywood_dance,punjabi,0.8896,0.0317,3
+bollywood_romantic__UGkLd1pxHQ0,"""Mere Rashke Qamar"" | Baadshaho | Ajay Devgn, Ileana, Nusrat & Rahat Fateh Ali Khan, Tanisk Manoj",T-Series,modern_melodic,desi_dance,bollywood_romantic,bollywood_dance,0.8886,0.0117,1
+bollywood_romantic__LUgpPmj6nR8,Navjot Ahuja - Khat (Official Audio),Navjot Ahuja,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8868,0.0307,4
+punjabi__KNjm7YhOgwI,SON OF SARDAAR 2 | THE PO PO SONG | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk Bagchi,T-Series,desi_dance,desi_dance,punjabi,bollywood_dance,0.8857,0.0278,3
+acoustic_indie__BOT2xL1-p6Q,Saahel - Baarish Mein Phir (Official Music Video),Saahel,modern_melodic,modern_melodic,acoustic_indie,bollywood_romantic,0.8852,0.0315,2
+punjabi_hiphop_trap__seEO3--Sy3c,CHORNI (Official Video) SIDHU MOOSE WALA | DIVINE | NAVKARAN BRAR,Sidhu Moose Wala,hiphop,hiphop,punjabi_hiphop_trap,desi_hiphop,0.8832,0.0500,3
+bollywood_dance__zC3UbTf4qrM,Afghan Jalebi (Ya Baba) FULL VIDEO Song | Phantom | Saif Ali Khan Katrina Kaif Pritam Asrar T-Series,T-Series,desi_dance,desi_dance,bollywood_dance,punjabi,0.8829,0.0341,4
+bollywood_romantic__gJLVTKhTnog,Anuv Jain - HUSN (Official Video),Anuv Jain,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8827,0.0331,0
+punjabi__i9ZBe2jMj8E,WANG - SUKHA | TANU GREWAL | MANNI SANDHU (OFFICIAL VIDEO),Collab Creations,desi_dance,hiphop,punjabi,punjabi_hiphop_trap,0.8826,0.0159,3
+punjabi__zCY0CywY2Q4,"""Teri Baanh Phadni Babbu Maan"" (Full Song)  | Pyaas",T-Series Apna Punjab,desi_dance,desi_dance,punjabi,bollywood_dance,0.8818,0.0431,4
+bollywood_romantic__9B14lTzsShc,I’m Done. (I-Popstar: Vol. 1),Maan Panu,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8812,0.0310,1
+bollywood_dance__vnlk8V-q0oU,Jhalak Dikhla Ja Full Song (HD) Aksar | Emraan Hashmi,T-Series,desi_dance,desi_dance,bollywood_dance,punjabi,0.8807,0.0327,4
+bollywood_dance__P4UnrmPFPA4,"Naal Nachna (From ""Dhurandhar"")",Shashwat Sachdev,desi_dance,hiphop,bollywood_dance,desi_hiphop,0.8801,0.0135,1
+punjabi__94vimg-so20,"Nawabzaade: TERE NAAL NACHNA Song Feat. Athiya Shetty | Badshah, Sunanda S | Raghav Punit Dharmesh",T-Series,desi_dance,desi_dance,punjabi,bollywood_dance,0.8801,0.0288,4
+bollywood_romantic__3Cp2QTBZAFQ,Finding Her (Jana Mere Sawalon Ka Manzar Tu) : Kushagra | Vanshika | Bharath | Karan Maini |UR Debut,UR DEBUT,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8796,0.0355,4
+punjabi_hiphop_trap__vJvp7i5fLas,"HISAAB - DIVINE, KARAN AUJLA | Official Music Video",DIVINE,hiphop,hiphop,punjabi_hiphop_trap,desi_hiphop,0.8779,0.0360,0
+acoustic_indie__i4anNIPeRO8,OutStation - Aaj/Kal (Official Music Video) | New Song 2026,OutStation,modern_melodic,modern_melodic,acoustic_indie,bollywood_romantic,0.8771,0.0408,2
+desi_hiphop__Y-mZ3XgnRG8,94 Flow,Big Boi Deep,hiphop,hiphop,desi_hiphop,punjabi_hiphop_trap,0.8765,0.0463,4
+acoustic_indie__OSmJnlZXvxk,BAADAL | Sanjith Hegde | Official Music Video,Sanjith Hegde,modern_melodic,modern_melodic,acoustic_indie,bollywood_romantic,0.8748,0.0368,4
+punjabi__a8HeAvHBmzk,Diljit Dosanjh | DON Official Music Video | Shah Rukh Khan,Diljit Dosanjh,desi_dance,hiphop,punjabi,punjabi_hiphop_trap,0.8731,0.0186,4
+bollywood_dance__eG-cS13QWmM,DIL DOOBA,Sonu Nigam,desi_dance,desi_dance,bollywood_dance,punjabi,0.8652,0.0528,1
+ghazal__DXy-x0lQUcs,Apne Khilaaf | Papon | Irshad | Irshad Kamil | Havells Mehfilz with Papon from the Living room.,Papon,indian_traditional,modern_melodic,ghazal,bollywood_romantic,0.8648,0.0214,4
+punjabi__wyQg8bBIwLE,Talja (Official Video) Jassa Dhillon | Deepak Dhillon | Gur Sidhu | Punjabi Song | Above All Album,Brown Town Music,desi_dance,hiphop,punjabi,punjabi_hiphop_trap,0.8627,0.0247,0
+bollywood_romantic__Ujb2c508yw0,Jaanam | Bad Newz | Vicky Kaushal | Triptii Dimri | Vishal Mishra,Saregama Music,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8614,0.0422,0
+desi_hiphop__RmkNeWCFRb4,"AIZAWL CITY INNIS BISH! - Kim The Beloved, Sangtei Khuptong | Official Music Video | Azadi Records",Kim The Beloved,hiphop,modern_melodic,desi_hiphop,acoustic_indie,0.8599,0.0214,4
+bollywood_dance__vZ_NpLWuL00,Manali Trance | Yo Yo Honey Singh & Neha Kakkar | The Shaukeens | Lisa Haydon | Akshay Kumar,Zee Music Company,desi_dance,indian_traditional,bollywood_dance,indian_classical,0.8597,0.0027,4
+acoustic_indie___uubuywm9UM,Dream Note ft. @ShreyaJainMusic - Kinaare(a song on long distance relationship) Official Music Video,Dream Note Official,modern_melodic,modern_melodic,acoustic_indie,bollywood_romantic,0.8597,0.0566,1
+punjabi__rrBE8ZuAtgY,Yo Yo Honey Singh: Gur Nalo Ishq Mitha (The YOYO Remake) Malkit Singh The Golden Star |Bhushan Kumar,T-Series,desi_dance,desi_dance,punjabi,bollywood_dance,0.8557,0.0534,2
+bollywood_dance__05TA9jNnCdU,"Jagga Jasoos: Galti Se Mistake Video Song | Ranbir, Katrina | Pritam, Arijit, Amit | Amitabh B",T-Series,desi_dance,desi_dance,bollywood_dance,punjabi,0.8548,0.0344,3
+bollywood_dance__lLM6pPrrAvQ,Akhiyaan Gulaab,MITRAZ,desi_dance,modern_melodic,bollywood_dance,bollywood_romantic,0.8533,0.0136,2
+bollywood_dance__b4b1cMVZOUU,Full Video: Hookah Bar | Khiladi 786 | Akshay Kumar & Asin | Himesh Reshammiya,T-Series,desi_dance,desi_dance,bollywood_dance,punjabi,0.8464,0.0632,0
+bollywood_dance__kd5KqlmcHNo,"The Breakup Song - Full Video | Ranbir, Anushka | Arijit, Badshah, Jonita, Nakash | Pritam | ADHM",Sony Music India,desi_dance,desi_dance,bollywood_dance,punjabi,0.8463,0.0788,2
+desi_hiphop__Km07GBS8myc,True Stories,APDHILLON,hiphop,hiphop,desi_hiphop,punjabi_hiphop_trap,0.8454,0.0802,3
+bollywood_dance__aT4N7jn2Eww,"Run Down The City - Monica | Dhurandhar | Ranveer S, Sara, Shashwat Sachdev, Reble, Asha Bhosle",Saregama Music,desi_dance,edm,bollywood_dance,edm,0.8449,0.0675,1
+bollywood_romantic__f419vqAt8PU,"Ishq (From ""Lost;Found"")",Faheem Abdullah,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8329,0.0773,1
+bollywood_romantic__J0_X4yHWDTc,"Kazinama, Musarrat Nazir - Ahista Ahista | Various Anime",Kazinama,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8308,0.0320,0
+bollywood_romantic__qWnzMwT6SKo,Dhadak - Title Track | Dhadak | Ishaan & Janhvi | Ajay Gogavale & Shreya Ghoshal | Ajay-Atul,Zee Music Company,modern_melodic,modern_melodic,bollywood_romantic,acoustic_indie,0.8269,0.0719,4
+ghazal__BXO2YuFW0L0,Rafta Rafta Voh Meri,Mehdi Hassan,indian_traditional,retro_bollywood,ghazal,retro_bollywood,0.8159,0.1185,1
+ghazal__TXohSWxSHxU,Begum Akhtar - yeh na thi hamari qismat,shaukeentabiyat,indian_traditional,indian_traditional,ghazal,indian_classical,0.8154,0.1222,4
+punjabi_hiphop_trap__2zQuvi3w7hQ,Defaulter | (Official Music Video) R Nait & Gurlez Akhtar | Mista Baaz |  Songs 2019 | Jass Records,Jass Records,hiphop,desi_dance,punjabi_hiphop_trap,punjabi,0.8106,0.0469,0
+bollywood_romantic__hcMzwMrr1tE,"Srivalli (Video) | Pushpa | Allu Arjun, Rashmika Mandanna | Javed Ali | DSP | Sukumar",T-Series,modern_melodic,indian_traditional,bollywood_romantic,ghazal,0.8106,0.0132,0
+desi_hiphop__IFo_s3Z5KUA,GAMAK SINHA SPOTIFY RAP 91 LIVE PERFORMANCE,Gamak Sinha,hiphop,hiphop,desi_hiphop,punjabi_hiphop_trap,0.8067,0.1111,0
+bollywood_romantic__eN6AYHAT8UM,"Yaad Piya Ki Aane Lagi | Divya Khosla Kumar |Neha K,Tanishk B,Jaani, Faisu, Radhika&Vinay |Bhushan K",T-Series,modern_melodic,edm,bollywood_romantic,edm,0.8059,0.0641,3

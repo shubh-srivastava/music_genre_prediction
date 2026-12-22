@@ -1,0 +1,53 @@
+{
+  "checkpoint": "checkpoints\\hierarchical_model.joblib",
+  "num_songs": 1150,
+  "mert_model": "m-a-p/MERT-v1-95M",
+  "whisper_model": "openai/whisper-base",
+  "level1_winner": {
+    "feature_set": "mert_whisper",
+    "classifier": "mlp",
+    "cv_accuracy": 0.9435,
+    "cv_macro_f1": 0.9485
+  },
+  "level2_winners": {
+    "desi_dance": {
+      "feature_set": "mert_whisper_mir",
+      "classifier": "mlp",
+      "cv_accuracy": 0.9034,
+      "cv_macro_f1": 0.9033
+    },
+    "hiphop": {
+      "feature_set": "mert_whisper",
+      "classifier": "mlp",
+      "cv_accuracy": 0.9375,
+      "cv_macro_f1": 0.9355
+    },
+    "indian_traditional": {
+      "feature_set": "mert_whisper_mir",
+      "classifier": "svm_rbf",
+      "cv_accuracy": 0.9515,
+      "cv_macro_f1": 0.9487
+    },
+    "modern_melodic": {
+      "feature_set": "mert_whisper_mir",
+      "classifier": "mlp",
+      "cv_accuracy": 0.8876,
+      "cv_macro_f1": 0.8875
+    }
+  },
+  "end_to_end_9class": {
+    "cv_accuracy": 0.887,
+    "cv_macro_f1": 0.8852
+  },
+  "shortcut_sanity": {
+    "duration_only": {
+      "leaf_acc": 0.22782608695652173,
+      "leaf_macro_f1": 0.19954426083508622
+    },
+    "rolloff95_only": {
+      "leaf_acc": 0.2417391304347826,
+      "leaf_macro_f1": 0.21303325970511708
+    }
+  },
+  "elapsed_seconds": 743.43
+}
